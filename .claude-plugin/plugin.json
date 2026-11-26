@@ -1,0 +1,14 @@
+{
+  "name": "voto-tuo",
+  "version": "0.2.0",
+  "description": "Genera caroselli Instagram \"Il voto è tuo\" (Ora!) da un testo: copertine con immagine AI, foto ritagliate nelle slide, controllo automatico dei testi, anteprima PNG e montaggio in Canva.",
+  "author": {
+    "name": "Ora!"
+  },
+  "keywords": [
+    "instagram",
+    "canva",
+    "carousel",
+    "social"
+  ]
+}

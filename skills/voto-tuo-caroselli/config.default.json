@@ -1,0 +1,7 @@
+{
+  "template_design_id": "DAHb7ZNhSss",
+  "logo_asset_id": "MAHb7UKU2FU",
+  "folder_id": "FAHb7dj9uNk",
+  "note": "ID dell'account Canva di chi ha creato la skill. Se non sono accessibili dal tuo account, vedi 'Primo uso' in SKILL.md e copia questo file in <cartella di lavoro>/config.json con i TUOI id (scratch_design_id = un design di prova qualsiasi, per esportare le immagini).",
+  "scratch_design_id": "DAHb7QtHMdo"
+}
